@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weight Converter</title>
+    <link rel="stylesheet" href="Weight Converter.css">
+</head>
+<body>
+    <div class="converter-container">
+        <h2>Weight Converter</h2>
+        <div class="input-group">
+            <label for="kilograms">Kilograms (kg):</label>
+            <input type="number" id="kilograms" placeholder="Enter weight in kg">
+        </div>
+        <div class="input-group">
+            <label for="units">Convert to:</label>
+            <select id="units">
+                <option value="pounds">Pounds (lbs)</option>
+                <option value="grams">Grams (g)</option>
+                <option value="ounces">Ounces (oz)</option>
+            </select>
+        </div>
+        <button id="convertBtn">Convert</button>
+        <div class="result-container">
+            <h3>Result:</h3>
+            <p id="result"></p>
+        </div>
+    </div>
+    <script src="Weight Converter.js"></script>
+</body>
+</html>
